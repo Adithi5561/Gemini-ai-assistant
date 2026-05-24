@@ -1,10 +1,10 @@
 from flask import Flask, render_template, request, jsonify
 from google import genai
-from google.genai import types  # కొత్తగా ఈ లైన్ యాడ్ చేసాం
+from google.genai import types  
 
 app = Flask(__name__)
 
-API_KEY = "AIzaSyB1PXroSjq0i9jzJEkH0IfuHO3jjPmD9pk"
+API_KEY = "AIzaSyDiVenqdOlr-855YLaCT2jhM1VISH-yAIk"
 client = genai.Client(api_key=API_KEY)
 
 @app.route('/')
